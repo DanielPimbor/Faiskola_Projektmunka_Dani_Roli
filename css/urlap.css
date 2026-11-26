@@ -4,7 +4,7 @@ body{
     margin: 0;
     padding: 30px;
     min-height: 100vh;
-    box-sizing: border-box;
+    box-sizing: border-box; /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
 }
 
 ::selection{
@@ -60,7 +60,7 @@ form input{
     color: rgb(44, 30, 6);
     border: 2px solid rgb(121, 88, 37);
     border-radius: 10px;
-    box-sizing: border-box;
+    box-sizing: border-box; /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
     transition: 0.3s;
 }
 
@@ -79,7 +79,7 @@ form button{
     font-weight: bold;
     border: none;
     border-radius: 10px;
-    cursor: pointer;
+    cursor: pointer;  /* POINTER LESZ A KURZOR */ 
     transition: 0.3s;
 }
 
