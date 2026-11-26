@@ -1,0 +1,110 @@
+body{
+    background-color: rgb(44, 30, 6);
+    color: rgb(44, 30, 6);
+    margin: 0;
+    padding: 30px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+::selection{
+    background-color: rgb(44, 30, 6);
+    color: wheat;
+}
+
+.urlap{
+    background-color: wheat;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 20px black;
+}
+
+.urlap h2{
+    font-size: 45px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.urlap h3{
+    font-size: 25px;
+    font-style: italic;
+    color: rgb(121, 88, 37);
+    text-align: center;
+}
+
+.urlap p{
+    font-size: 20px;
+    text-align: center;
+}
+
+form p{
+    margin-bottom: 25px;
+}
+
+form label{
+    display: block;
+    text-align: left;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input{
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    background-color: rgb(255, 244, 223);
+    color: rgb(44, 30, 6);
+    border: 2px solid rgb(121, 88, 37);
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+form input:focus{
+    outline: none;
+    border-color: rgb(44, 30, 6);
+    box-shadow: 0px 0px 8px rgb(121, 88, 37);
+}
+
+form button{
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(73, 51, 17);
+    color: wheat;
+    font-size: 23px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background-color: rgb(121, 88, 37);
+    transform: scale(1.02);
+}
+
+.vissza{
+    display: block;
+    text-align: center;
+    color: rgb(121, 88, 37);
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.vissza:hover{
+    color: rgb(44, 30, 6);
+    text-decoration: underline;
+}
+
+footer{
+    color: wheat;
+    text-align: center;
+    padding: 15px;
+}
