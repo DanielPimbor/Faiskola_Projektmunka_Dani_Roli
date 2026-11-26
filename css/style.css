@@ -5,6 +5,7 @@ body{
 
 h2{
     font-size: 50px;
+    margin-top: 0;
 }
 
 ::selection {
@@ -82,20 +83,240 @@ h2{
 
 #bemutatas{
     background-color: wheat;
+    padding: 30px 60px;
+}
+
+#bemutatas h2{
+    text-align: center;
+    margin-top: 0;
+    font-size: 60px;
+}
+
+.bemutatas-tartalom{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.bemutatas-szoveg{
+    font-size: 23px;
+    line-height: 1.6;
+}   
+
+.bemutatas-szoveg h3{
+    font-size: 30px;
+}
+
+.bemutatas-kep img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 3px rgb(44, 30, 6);
+    transition: 0.3s;
+    border: 5px solid rgb(44, 30, 6);
+}
+
+.bemutatas-kep img:hover{
+    transform: scale(1.03);
+}
+
+.szlogen{
+    font-style: italic;
+    color: rgb(121, 88, 37);
 }
 
 #novenyeink{
     background-color: wheat;
 }
 
+#novenyeink h2{
+    text-align: center;
+    font-size: 60px;
+}
+
+.viragok{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 40px 100px;
+}
+
+.viragkep{
+    background-color: rgb(73, 51, 17);
+    border: 5px solid rgb(44, 30, 6);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgb(44, 30, 6);
+    transition: 0.2s;
+}
+
+.viragkep img{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.viragkep h3{
+    color: rgb(233, 224, 207);
+    font-size: 25px;
+    margin: 0;
+    padding: 15px;
+}
+
+.viragkep:hover{
+    transform: scale(1.03);
+}
+
+
 #dijaink{
     background-color: wheat;
 }
+
+#dijaink h2{
+    text-align: center;
+    font-size: 60px;
+}
+
+#dijaink{
+    background-color: wheat;
+    padding: 30px 60px;
+    
+}
+
+.dijaink-tartalom{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.dijaink-szoveg{
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+.dijaink-szoveg h3{
+    font-size: 30px;
+}
+
+.dijaink-szoveg li{
+    margin-bottom: 10px;
+}
+
+.dijaink-kep img{
+    width: 600px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid rgb(44, 30, 6);
+    box-shadow: 0px 0px 15px 3px rgb(44, 30, 6);
+    box-sizing: border-box;
+}
+
 
 #melleklapok{
     background-color: wheat;
 }
 
+#melleklapok h2{
+    text-align: center;
+    font-size: 60px;
+}
+
+#melleklapok{
+    background-color: wheat;
+    padding: 30px 60px;
+}
+
+#melleklapok h2{
+    text-align: center;
+    font-size: 60px;
+}
+
+.melleklapok-tartalom{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 30px 40px;
+}
+
+.melleklap{
+    background-color: rgb(73, 51, 17);
+    color: wheat;
+    border: 5px solid rgb(44, 30, 6);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(44, 30, 6);
+    text-align: center;
+    padding: 40px;
+    transition: 0.3s;
+}
+
+.melleklap h3{
+    font-size: 35px;
+    margin-top: 0;
+}
+
+.melleklap p{
+    font-size: 23px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.melleklap a{
+    display: inline-block;
+    background-color: wheat;
+    color: rgb(44, 30, 6);
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.melleklap:hover{
+    transform: scale(1.03);
+}
+
+.melleklap a:hover{
+    background-color: rgb(121, 88, 37);
+    color: white;
+}
+
 footer{
     background-color: wheat;
+    text-align: center;
+}
+
+.navigacio,
+.videoszoveg,
+#bemutatas,
+#novenyeink,
+#dijaink,
+#melleklapok{
+    border-bottom: 15px solid rgb(44, 30, 6);
+    margin: 0;
+    display: flow-root;
+}
+
+.navigacio,
+.videoszoveg{
+    display: flex;
+}
+
+#novenyeink h2,
+#dijaink h2,
+#melleklapok h2{
+    margin-bottom: 0;
+    padding: 20px;
+}
+
+footer p{
+    margin: 0;
+    padding: 15px;
 }

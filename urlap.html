@@ -1,35 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Jelentkezés - A Bölcs Misztikus Faiskola</title>
+    <link rel="stylesheet" href="css/urlap.css">
+    <link rel="icon" href="images/logo.png">
 </head>
+
 <body>
-    <h2>Csatlakozz hozzánk!</h2>
-            <p>Regisztrálj és jelentkezz a faültető programmunkra!</p>
-            <form action="jelentkezes.php" method="post">
 
-                <p>
-                    <label for="nev">Teljes név</label><br>
-                    <input type="text" id="nev" name="nev" placeholder="Kovács Anna" required>
-                </p>
+    <div class="urlap">
+        <h2>Csatlakozz hozzánk!</h2>
 
-                <p>
-                    <label for="email">E-mail cím</label><br>
-                    <input type="email" id="email" name="email" placeholder="anna@example.com" required>
-                </p>
+        <h3>Legyél te is palánta pajti!</h3>
 
-                <p>
-                    <label for="tel">Telefonszám</label><br>
-                    <input type="tel" id="tel" name="telefon" placeholder="+36 30 123 4567">
-                </p>
+        <p>Regisztrálj és jelentkezz a faültető programunkra!</p>
 
-                <p>
-                    <label for="szul">Születési dátum</label><br>
-                    <input type="date" id="szul" name="szuletes" required>
-                </p>
-                <button type="submit">Jelentkezem</button>
-            </form>
+        <form onsubmit="alert('Sikeres jelentkezés! Üdv a palánta pajtik között!'); this.reset(); return false;">
+
+            <p>
+                <label for="nev">Teljes név</label>
+                <input type="text" id="nev" name="nev"
+                    placeholder="Cicc Imre" required>
+            </p>
+
+            <p>
+                <label for="email">E-mail cím</label>
+                <input type="email" id="email" name="email"
+                    placeholder="anna@pelda.com" required>
+            </p>
+
+            <p>
+                <label for="tel">Telefonszám</label>
+                <input type="tel" id="tel" name="telefon"
+                    placeholder="+36 30 123 4567">
+            </p>
+
+            <p>
+                <label for="szul">Születési dátum</label>
+                <input type="date" id="szul" name="szuletes" required>
+            </p>
+
+            <button type="submit">Jelentkezem!</button>
+
+        </form>
+
+        <a class="vissza" href="index.html">
+            ← Vissza a főoldalra
+        </a>
+    </div>
+
+    <footer>
+        <p>A BÖLCS MISZTIKUS FAISKOLA &copy; 2026</p>
+    </footer>
+
 </body>
+
 </html>
