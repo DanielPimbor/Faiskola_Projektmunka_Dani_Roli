@@ -1,18 +1,27 @@
-body{
+body {
     background-color: rgb(44, 30, 6);
     color: rgb(44, 30, 6);
     margin: 0;
     padding: 30px;
     min-height: 100vh;
-    box-sizing: border-box; /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
+    box-sizing: border-box;
+    /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
 }
 
-::selection{
+img {
+    width: 150px;
+    height: auto;
+    position: absolute;
+    left: 20px;
+    top: 0px;
+}
+
+::selection {
     background-color: rgb(44, 30, 6);
     color: wheat;
 }
 
-.urlap{
+.urlap {
     background-color: wheat;
     max-width: 550px;
     margin: 20px auto;
@@ -21,30 +30,30 @@ body{
     box-shadow: 0px 0px 20px black;
 }
 
-.urlap h2{
+.urlap h2 {
     font-size: 45px;
     text-align: center;
     margin-top: 0;
     margin-bottom: 10px;
 }
 
-.urlap h3{
+.urlap h3 {
     font-size: 25px;
     font-style: italic;
     color: rgb(121, 88, 37);
     text-align: center;
 }
 
-.urlap p{
+.urlap p {
     font-size: 20px;
     text-align: center;
 }
 
-form p{
+form p {
     margin-bottom: 25px;
 }
 
-form label{
+form label {
     display: block;
     text-align: left;
     font-size: 22px;
@@ -52,7 +61,7 @@ form label{
     margin-bottom: 8px;
 }
 
-form input{
+form input {
     width: 100%;
     padding: 15px;
     font-size: 18px;
@@ -60,17 +69,18 @@ form input{
     color: rgb(44, 30, 6);
     border: 2px solid rgb(121, 88, 37);
     border-radius: 10px;
-    box-sizing: border-box; /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
+    box-sizing: border-box;
+    /*teljes szélességének és magasságának számításába beleszámítjuk a paddingot (belső margót) és a border-t (keretet).*/
     transition: 0.3s;
 }
 
-form input:focus{
+form input:focus {
     outline: none;
     border-color: rgb(44, 30, 6);
     box-shadow: 0px 0px 8px rgb(121, 88, 37);
 }
 
-form button{
+form button {
     width: 100%;
     padding: 15px;
     background-color: rgb(73, 51, 17);
@@ -79,16 +89,17 @@ form button{
     font-weight: bold;
     border: none;
     border-radius: 10px;
-    cursor: pointer;  /* POINTER LESZ A KURZOR */ 
+    cursor: pointer;
+    /* POINTER LESZ A KURZOR */
     transition: 0.3s;
 }
 
-form button:hover{
+form button:hover {
     background-color: rgb(121, 88, 37);
     transform: scale(1.02);
 }
 
-.vissza{
+.vissza {
     display: block;
     text-align: center;
     color: rgb(121, 88, 37);
@@ -98,13 +109,18 @@ form button:hover{
     transition: 0.3s;
 }
 
-.vissza:hover{
+.vissza:hover {
     color: rgb(44, 30, 6);
     text-decoration: underline;
 }
 
-footer{
+footer {
     color: wheat;
     text-align: center;
     padding: 15px;
+}
+
+footer ::selection{
+    color: rgb(44, 30, 6);
+    background-color: wheat;
 }
