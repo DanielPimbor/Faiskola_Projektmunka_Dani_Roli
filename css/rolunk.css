@@ -1,4 +1,3 @@
-
 html {
     scrollbar-gutter: stable;
 }
@@ -19,10 +18,11 @@ body {
     color: rgb(255, 244, 223);
 }
 
-h2{
+h2 {
     font-size: 40px;
     text-align: center;
 }
+
 .menu {
     padding: 30px;
     display: flex;
@@ -31,8 +31,8 @@ h2{
 }
 
 
-.menu a{
-    display: inline-block;   
+.menu a {
+    display: inline-block;
     color: rgb(44, 30, 6);
     text-decoration: none;
     padding: 30px;
@@ -45,7 +45,7 @@ h2{
     transform: scale(1.3);
 }
 
-.menu img{
+.menu img {
     width: 150px;
     height: auto;
     position: absolute;
@@ -71,12 +71,10 @@ h2{
     border-radius: 20px;
     box-shadow: 0px 0px 15px 3px rgb(78, 56, 18);
     border: 5px solid rgb(61, 46, 20);
-    transition: 0.3s;
+
 }
 
-.szemely img :hover{
-    transform: scale(1.3);
-}
+
 
 .szemely h3 {
     font-size: 38px;
@@ -105,14 +103,17 @@ h2{
     display: block;
     margin: 20px auto;
     border-radius: 8px;
+    box-shadow: 0px 0px 15px 3px rgb(78, 56, 18);
+    border: 5px solid rgb(61, 46, 20);
+
 }
 
-.gomb{
+.gomb {
     text-align: center;
     padding-bottom: 20px;
 }
 
-.gomb a{
+.gomb a {
     display: inline-block;
     background-color: rgb(73, 51, 17);
     color: wheat;
@@ -125,7 +126,7 @@ h2{
     transition: 0.3s;
 }
 
-.gomb a:hover{
+.gomb a:hover {
     background-color: rgb(121, 88, 37);
     color: white;
     transform: scale(1.05);
@@ -149,7 +150,7 @@ footer {
         font-size: 32px;
     }
 
-    
+
     .menu {
         display: block;
         padding: 15px;
@@ -167,7 +168,7 @@ footer {
         padding: 10px;
     }
 
-    
+
     .kepek {
         grid-template-columns: 1fr;
         width: 90%;
@@ -182,7 +183,7 @@ footer {
         font-size: 18px;
     }
 
-    
+
     .tortenetunk,
     .jovonk {
         padding-left: 15px;
